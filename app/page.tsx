@@ -696,7 +696,7 @@ export default function Home() {
                 <div className="flex flex-col lg:flex-row items-start lg:items-center gap-4 lg:gap-6 text-sm">
                   <div>
                     <span className="text-gray-400">Developed by:</span>
-                    <span className="text-gray-900 font-medium ml-1">Prathamesh Jadhav</span>
+                    <span className="text-gray-900 font-medium ml-1">Pooja</span>
                   </div>
                 </div>
 
